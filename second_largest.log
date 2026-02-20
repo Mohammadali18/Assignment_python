@@ -1,0 +1,12 @@
+2026-02-20 19:42:43,598 - INFO - Finding second largest element in the list
+2026-02-20 19:42:43,598 - INFO - Checking number: 10
+2026-02-20 19:42:43,598 - INFO - Updated largest=10, second=-inf
+2026-02-20 19:42:43,598 - INFO - Checking number: 20
+2026-02-20 19:42:43,598 - INFO - Updated largest=20, second=10
+2026-02-20 19:42:43,598 - INFO - Checking number: 5
+2026-02-20 19:42:43,598 - INFO - Checking number: 8
+2026-02-20 19:42:43,598 - INFO - Checking number: 30
+2026-02-20 19:42:43,598 - INFO - Updated largest=30, second=20
+2026-02-20 19:42:43,598 - INFO - Checking number: 25
+2026-02-20 19:42:43,600 - INFO - Updated second=25
+2026-02-20 19:42:43,600 - INFO - Second largest element found: 25

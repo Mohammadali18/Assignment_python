@@ -1,0 +1,5 @@
+2026-02-20 20:01:19,677 - INFO - Starting missing number calculation
+2026-02-20 20:01:19,677 - INFO - Input list: [1, 2, 4, 5, 6]
+2026-02-20 20:01:19,677 - INFO - Expected sum (1 to 6): 21
+2026-02-20 20:01:19,677 - INFO - Actual sum of list: 18
+2026-02-20 20:01:19,677 - INFO - Missing number found: 3

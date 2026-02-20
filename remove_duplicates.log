@@ -1,0 +1,3 @@
+2026-02-20 19:58:52,643 - INFO - Starting duplicate removal process
+2026-02-20 19:58:52,643 - INFO - Original list: [1, 2, 3, 2, 4, 1, 5, 3, 6]
+2026-02-20 19:58:52,644 - INFO - List after removing duplicates: [1, 2, 3, 4, 5, 6]
